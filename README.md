@@ -2,14 +2,13 @@
 
 **Synthesizing Post-Disaster Street Views from Satellite Imagery via Generative Vision Models**
 
-[![IGARSS 2026](https://img.shields.io/badge/IGARSS%202026-10.1109%2FIGARSS60577.2026.11730816-00629B.svg)](https://doi.org/10.1109/IGARSS60577.2026.11730816)
 [![arXiv](https://img.shields.io/badge/arXiv-2603.20697-b31b1b.svg)](https://arxiv.org/abs/2603.20697)
-[![IGARSS](https://img.shields.io/badge/Conference-IGARSS%202026-blue.svg)](https://igarss2026.org)
+[![IGARSS](https://img.shields.io/badge/Conference-IGARSS%202026-blue.svg)](https://doi.org/10.1109/IGARSS60577.2026.11730816)
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0%2B-ee4c2c?logo=pytorch)](https://pytorch.org/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-> Accepted at **IEEE IGARSS 2026**
+> Published in the **IEEE IGARSS 2026** proceedings, pp. 1764–1768, [doi:10.1109/IGARSS60577.2026.11730816](https://doi.org/10.1109/IGARSS60577.2026.11730816)
 
 ## Updates
 
