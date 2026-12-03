@@ -2,6 +2,7 @@
 
 **Synthesizing Post-Disaster Street Views from Satellite Imagery via Generative Vision Models**
 
+[![IGARSS 2026](https://img.shields.io/badge/IGARSS%202026-10.1109%2FIGARSS60577.2026.11730816-00629B.svg)](https://doi.org/10.1109/IGARSS60577.2026.11730816)
 [![arXiv](https://img.shields.io/badge/arXiv-2603.20697-b31b1b.svg)](https://arxiv.org/abs/2603.20697)
 [![IGARSS](https://img.shields.io/badge/Conference-IGARSS%202026-blue.svg)](https://igarss2026.org)
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python)](https://www.python.org/)
@@ -57,14 +58,23 @@ Ground-level street-view imagery is critical for post-disaster damage assessment
 ## Citation
 
 ```bibtex
-@article{yang2026satellite,
-  title   = {Satellite-to-Street: Synthesizing Post-Disaster Views from Satellite
-             Imagery via Generative Vision Models},
-  author  = {Yang, Yifan and Zou, Lei and Jepson, Wendy},
-  journal = {arXiv preprint arXiv:2603.20697},
-  year    = {2026}
+@inproceedings{yang2026satellite,
+  author    = {Yang, Yifan and Zou, Lei and Jepson, Wendy},
+  title     = {Satellite-to-Street: Synthesizing Post-Disaster Views from Satellite
+               Imagery via Generative Vision Models},
+  booktitle = {IGARSS 2026 - 2026 IEEE International Geoscience and Remote Sensing Symposium},
+  address   = {Washington, DC, USA},
+  year      = {2026},
+  month     = aug,
+  pages     = {1764--1768},
+  publisher = {IEEE},
+  doi       = {10.1109/IGARSS60577.2026.11730816}
 }
 ```
+
+Y. Yang, L. Zou, and W. Jepson, "Satellite-to-Street: Synthesizing Post-Disaster Views from Satellite Imagery via Generative Vision Models," in *Proc. IEEE Int. Geosci. Remote Sens. Symp. (IGARSS)*, Washington, DC, USA, 2026, pp. 1764–1768, doi: [10.1109/IGARSS60577.2026.11730816](https://doi.org/10.1109/IGARSS60577.2026.11730816).
+
+Preprint: [arXiv:2603.20697](https://arxiv.org/abs/2603.20697).
 
 ---
 
